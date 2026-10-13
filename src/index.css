@@ -5,8 +5,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    /* Offset anchor jumps so sections don't land under the fixed 4rem navbar. */
-    scroll-padding-top: 4rem;
+    /* The fixed-navbar offset for anchor jumps lives on each target section
+       (`scroll-mt-16`). Setting it here too would double the offset. */
     -webkit-text-size-adjust: 100%;
   }
 
@@ -92,9 +92,13 @@
   backface-visibility: hidden;
 }
 
-/* Prevent horizontal scrollbar on small screens with translated elements */
+/* Prevent horizontal scrollbar on small screens with translated elements.
+   Use `clip`, not `hidden`: `overflow-x: hidden` forces `overflow-y` to compute
+   to `auto`, which makes <body> a scroll container and silently breaks smooth
+   scrolling (scroll-behavior / scrollInto, etc.). `clip` hides the overflow
+   without establishing a scroll container. */
 body {
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* ─── Testimonials marquee ───

@@ -18,8 +18,6 @@ export const NAV_LINKS: NavLink[] = [
   { label: 'Accueil', type: 'anchor', hash: 'accueil' },
   { label: 'Le restaurant', type: 'anchor', hash: 'concept' },
   { label: 'Menu', type: 'page', to: '/menu' },
-  { label: 'Galerie', type: 'anchor', hash: 'galerie' },
-  { label: 'Réserver', type: 'anchor', hash: 'reserver' },
   { label: 'Privatisations', type: 'page', to: '/privatisation' },
   { label: 'Contact', type: 'anchor', hash: 'contact' },
 ];

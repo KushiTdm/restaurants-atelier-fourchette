@@ -80,10 +80,7 @@ export default function Navbar() {
       <nav className="max-w-7xl mx-auto px-5 sm:px-6 h-16 flex items-center justify-between">
         {/* Logo */}
         <a href="/" onClick={(e) => handleAnchor(e, 'accueil')} className="flex-shrink-0">
-          <div className="font-serif font-semibold text-bark-900 leading-tight text-[17px]">
-            Atelier &amp;<br />
-            <span>Fourchette</span>
-          </div>
+          <img src="/logo.png" alt="Atelier &amp; Fourchette — Cantine de saison" className="h-9 sm:h-10 w-auto" />
         </a>
 
         {/* Desktop links */}

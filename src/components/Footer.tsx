@@ -7,10 +7,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 mb-12">
           {/* Brand */}
           <div className="footer-col">
-            <div className="font-serif font-semibold text-cream-100 text-lg leading-tight mb-1">
-              Atelier &amp;<br />Fourchette
-            </div>
-            <p className="section-label text-cream-400 text-[10px] mb-4">Cantine de Saison</p>
+            <img src="/logo-light.png" alt="Atelier &amp; Fourchette" className="h-12 w-auto mb-4" />
             <div className="flex gap-3">
               <a
                 href="https://instagram.com"
@@ -132,16 +129,15 @@ export default function Footer() {
         {/* Signature agence */}
         <div className="mt-4 text-center">
           <p className="font-sans text-cream-400 text-xs opacity-60">
-            Conçu &amp; développé par{' '}
+            Site créé par{' '}
             <a
-              href="https://neuraweb.tech"
+              href="https://neuraweb.fr"
               target="_blank"
               rel="noopener noreferrer"
               className="text-terracotta-400 hover:text-terracotta-300 transition-colors"
             >
-              NeuraWeb
+              NeuraWeb.fr
             </a>
-            {' '}— agence web, automatisation &amp; intégration IA
           </p>
         </div>
       </div>
